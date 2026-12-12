@@ -42,7 +42,7 @@ then hardened with input validation, authorization checks, an automated test sui
 ## Getting started
 
 ```bash
-git clone https://github.com/dianr6boy1386/Network.git
+git clone https://github.com/dyan08/Network.git
 cd Network
 
 python -m venv .venv
